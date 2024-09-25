@@ -21,9 +21,9 @@ Issue | Asia tai tehtävä, joka halutaan hoitaa
 
 | Lyhenne | Merkitys |
 |---|---|
-U |
-A |
-M |
-D |
+U | Untracked - tiedostoa ei olet tuotu versiohallintaan (not staged)
+A | Added - tiedosto on lisätty ja otettu versiohallintaan (staged)
+M | Modified - tiedostoa on muokattu sen versiohallintaan lisäämisen jälkeen
+D | Deleted - tiedosto on poistettu sen jälkeen kun se on lisätty versiohallintaan.
  
 

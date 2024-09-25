@@ -13,5 +13,17 @@ Fetch | Selvittää onko etärepositoriossa muutoksia, jotka voisi päivittää
 Local | Paikallinen repositorio, oman tietokoneen hakemisto (kansio)
 Remote | Etärepossitorio, esim Github
 Origin | Etärepositorio, josta koodi on kloonattu, esim. Github
+Clone | Kloonataan (etä)repositorio paikalliseen repositorioon
+Fork | Itsenäinen kopio repositoriosta
+Issue | Asia tai tehtävä, joka halutaan hoitaa
 
+# Visual Studio Coden:n tiedostostatukset
+
+| Lyhenne | Merkitys |
+|---|---|
+U |
+A |
+M |
+D |
+ 
 

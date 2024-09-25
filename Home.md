@@ -1,0 +1,17 @@
+# Git-komentoja
+
+| Git-komento | Käyttötarkoitus |
+|---|---|
+Branch | Sovelluskehityshaara pitää eri moduulit ja versiot erillä toisistaan -> vain yhteen moduuliin muutoksia kerrallaan
+Commit | Kuittaus, vahvistetaan muutoksen tallennus versiohallintaan
+Stage | Otetaan kooditiedostot versiohallintaan ennen vahvistamista
+Merge | Yhdistetään haara toiseen haaraan
+Push | Työnnetään paikallisen repositorion muutokset etärepositorioon 
+Pull | Haetaan muutokset etärepositoriosta paikalliseen repositorioon
+Pull request | Pyyntö lisätä tehdyt muutokset haluttuun kehityshaaraan
+Fetch | Selvittää onko etärepositoriossa muutoksia, jotka voisi päivittää 
+Local | Paikallinen repositorio, oman tietokoneen hakemisto (kansio)
+Remote | Etärepossitorio, esim Github
+Origin | Etärepositorio, josta koodi on kloonattu, esim. Github
+
+
